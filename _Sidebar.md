@@ -27,4 +27,4 @@
 - 🩺 [15 KB 原廠色彩還原補丁](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/download/v5.5.1-hotfix/A6400-Factory-Color-Reset-Patch-NoWSL-WSL2.zip)
 - 🐛 [Issues 回報問題](https://github.com/PCIEARIA/A6400-Extra-Menu/issues)
 - ☕ [贊助支持開發](https://github.com/PCIEARIA/A6400-Extra-Menu/blob/main/SPONSOR.md)
-- 💬 QQ 交流群：`297205822`（密碼 `PCIE0701`）
+- 💬 QQ 交流群：`1067950967`（密碼 `PCIE0701`）
