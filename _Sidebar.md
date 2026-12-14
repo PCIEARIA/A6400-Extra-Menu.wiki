@@ -1,12 +1,22 @@
-### 📖 A6400 Extra-Menu 官方手冊
+### 📖 A6400 Extra-Menu 官方百科
 
+#### 🚀 入門與安裝
 - 🏠 [**首頁總覽與版本選擇**](Home)
-- 🚀 [**安裝、升級與安全回滾**](Install-and-Rollback)
-- 🎨 [**硬體膠片 LUT 與 SD 自訂**](Live-Film-LUT-Guide)
+- 📋 [**Tab 7 全模組功能一覽**](Tab7-Modules-Overview)
+- 🛠️ [**安裝、升級與安全回滾**](Install-and-Rollback)
+
+#### 🎨 影像與擴充功能
+- 🎞️ [**硬體膠片 LUT 與自訂包**](Live-Film-LUT-Guide)
 - 🌗 [**原生雙重曝光與鬼影疊層**](Double-Exposure-Guide)
 - 🔊 [**SD WAV 快門音與靜音解鎖**](Shutter-Sounds-and-Silent-Unlock)
-- 🎬 [**10-bit 4:2:2 錄影設定指南**](Cine422-10bit-Video-Guide)
-- 🛠️ [**常見問題排錯 FAQ**](FAQ-and-Troubleshooting)
+- 🎬 [**10-bit 4:2:2 錄影與 6K 超採**](Cine422-10bit-Video-Guide)
+- 🖥️ [**螢幕校色、UI 60fps 與 5GHz Wi-Fi**](DisplayCal-UI60fps-and-WiFi5GHz)
+
+#### 🔬 技術、排錯與社群
+- 🛡️ [**底層架構與六大防磚機制**](Architecture-and-Safety)
+- ❓ [**常見問題與排錯大全 (FAQ)**](FAQ-and-Troubleshooting)
+- 🕰️ [**歷史版本演進與跨機型展示**](Version-History-and-Showcase)
+- 💖 [**社群交流、貢獻者與鳴謝**](Community-Donors-and-License)
 
 ---
 
@@ -14,6 +24,7 @@
 - 📦 [下載最新正式版 (Releases)](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/latest)
 - 📷 [A6100 V5.3.2 Universal](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v5.3.2-a6100-universal)
 - 🍎 [macOS AI 一鍵刷機 Skill](https://github.com/PCIEARIA/A6400-Extra-Menu/blob/main/skills/macos-install/SKILL.md)
-- 🐛 [回報問題 (Issues)](https://github.com/PCIEARIA/A6400-Extra-Menu/issues)
+- 🩺 [15 KB 原廠色彩還原補丁](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/download/v5.5.1-hotfix/A6400-Factory-Color-Reset-Patch-NoWSL-WSL2.zip)
+- 🐛 [Issues 回報問題](https://github.com/PCIEARIA/A6400-Extra-Menu/issues)
 - ☕ [贊助支持開發](https://github.com/PCIEARIA/A6400-Extra-Menu/blob/main/SPONSOR.md)
-- 💬 QQ 交流群：`297205822`
+- 💬 QQ 交流群：`297205822`（密碼 `PCIE0701`）
