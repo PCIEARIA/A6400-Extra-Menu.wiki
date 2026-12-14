@@ -6,7 +6,7 @@
 
 ## 一、世代演進總覽（V0 → V5.5.1-Hotfix / V Test / V Lite）
 
-![A6400 Extra-Menu 三條官方發佈路線圖](https://raw.githubusercontent.com/PCIEARIA/A6400-Extra-Menu/main/docs/images/a6400-release-tracks.png)
+![A6400 Extra-Menu 三條官方發佈路線圖](https://raw.githubusercontent.com/PCIEARIA/A6400-Extra-Menu/main/docs/images/a6400-release-tracks.png?v=2)
 
 | 世代 | 代表版本 | 架構核心與劃時代突破 |
 | :--- | :--- | :--- |
