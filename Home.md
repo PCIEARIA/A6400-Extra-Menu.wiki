@@ -23,7 +23,7 @@
 
 ## 🧭 專案三條發佈路線（`V x.xx` / `V Test` / `V Lite`）
 
-![A6400 Extra-Menu 三條官方發佈路線圖](https://raw.githubusercontent.com/PCIEARIA/A6400-Extra-Menu/main/docs/images/a6400-release-tracks.png?v=2)
+![A6400 Extra-Menu 三條官方發佈路線圖](https://raw.githubusercontent.com/PCIEARIA/A6400-Extra-Menu/3a41494/docs/images/a6400-release-tracks.png)
 
 為了讓不同需求的攝影師都能安心找到最適合自己的版本，**A6400 Extra-Menu** 正式劃分為三條獨立發佈線：
 
