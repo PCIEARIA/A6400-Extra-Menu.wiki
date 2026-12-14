@@ -6,6 +6,9 @@
 
 ![10 款內建膠片模擬全家福](https://raw.githubusercontent.com/PCIEARIA/A6400-Extra-Menu/main/docs/images/a6400-10films-family.png)
 
+> 🪶 **只要膠片模擬、不想裝雙重曝光／快門音／錄影等其他模組？**
+> 請直接下載獨立精簡線 [**`V Lite V1`（`v.lite-1`）**](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v.lite-1)！`V Lite` 僅含 `FilmSimLUT` + `SD_LUT_Pack` + 右滑 `LutSwipe` + `SafeReset`（`91 KB` 極致精簡，後續只更新 LUT 模擬項目）。註：`V Lite` 因不含 `ShutterSound` 模組，請以**螢幕右緣向左滑**或 **Tab 7 / 創意風格**喚出滾輪（無實體長按快捷鍵）。
+
 ---
 
 ## 一、三種喚出原生透明 LUT 滾輪方式

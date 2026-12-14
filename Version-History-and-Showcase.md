@@ -14,7 +14,9 @@
 | **V5.0–V5.2.7（原生 Tab 7）** | `V5.2.7-Universal` | **徹底轉型為原生 Sony `MENU` 第 7 分頁（`MLV2` SMOD v2）與真實硬體 ISP 即時調色（0ms 預覽！）**；`V5.2.7` 為最後保留「選單全觸控 MTF2」的紀念版本。 |
 | **V5.3.0–V5.4.5（全能穩定化）** | `V5.3.0` → `V5.4.5-Universal` | 加入 `UI 60fps 加速`、`DisplayCal` VPH 螢幕 5 檔校色、`5GHz Wi-Fi`、`螢幕 60fps`、`Cine422 10-bit 4:2:2`（4K/1080p 自動防綠屏聯動）、SD `/SOUNDS/` 5 槽免轉碼 WAV、拔卡回原廠、`A6400_OFF` 急停與 `SafeReset`。 |
 | **V5.4.6–V5.5.0（雙重曝光 & 靜音解鎖）** | `V5.4.6-SKer` → `V5.5.0-SELDv1` | 加入 `SilentShutterUnlock` 靜音快門解鎖，並實現零掃卡 **DRAM 原地混合直出雙重曝光＋40% 半透明鬼影（VSync 零閃爍＋EVF 正常）**。 |
-| **V5.5.1-Hotfix（現任最新版 ⭐）** | **`V5.5.1-Hotfix`** | **緊急修復 WBI 關機再開機 LUT 鎖死 Bug** ＋ **新增 `2.3 KB` 右側左滑直喚原廠 LUT 滾輪** ＋ **移除分頁圖示外觀更精簡**。 |
+| **V5.5.1-Hotfix（全功能現任最新版 ⭐）** | **`V5.5.1-Hotfix`** | **緊急修復 WBI 關機再開機 LUT 鎖死 Bug** ＋ **新增 `2.3 KB` 右側左滑直喚原廠 LUT 滾輪** ＋ **移除分頁圖示外觀更精簡**。 |
+| **V Test（實驗嘗鮮分支）** | **`V.Test 2` (`v.test-2`)** | 獨立 Pre-release 實驗路線，收錄前沿試作功能供進階玩家測試回饋。 |
+| **V Lite（純 LUT 精簡路線 ⭐ 全新分支）** | **`V Lite V1` (`v.lite-1`)** | 獨立精簡路線，**僅保留膠片模擬 LUT 相關 4 模組**（`FilmSimLUT` + `SD_LUT_Pack` + `LutSwipe` + `SafeReset`，核心包僅 `91 KB`），**後續僅更新與 LUT 膠片模擬相關功能**。 |
 
 ---
 
