@@ -8,7 +8,7 @@
 
 ### Q1：關機再開機後，Tab 7 看得到「膠片模擬 LUT」但怎麼點都打不開？
 - **原因**：這是先前 `V5.4.6-SKer` 與 `V5.5.0-SELDv1` 的已知 Bug——關機保護旗標在 Sony **WBI 休眠熱喚醒**後殘留鎖死。
-- **解法**：請直接下載並覆蓋安裝最新 **[`V5.5.1-Hotfix`](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v5.5.1-hotfix)**（已徹底根治，並新增螢幕右側向左滑直接喚出原廠 LUT 滾輪）。
+- **解法**：請直接下載並覆蓋安裝最新 **[`V5.6.0-FocusBracket`](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v5.6.0-focusbracket)**（已自 `V5.5.1-Hotfix` 起徹底根治，並新增螢幕右側向左滑喚出 LUT 與原生對焦包圍）。
 
 ### Q2：刷機成功顯示 `V3_CLITE_DEPLOY_OK`，但進 MENU 找不到第 7 分頁（Tab 7）？
 **99% 的原因是以下 3 項之一：**

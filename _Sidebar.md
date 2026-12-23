@@ -27,7 +27,7 @@
 - 🧪 [實驗嘗鮮分支 (V Test)](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v.test-2)
 - 📷 [A6100 V5.3.2 Universal](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v5.3.2-a6100-universal)
 - 🍎 [macOS AI 一鍵刷機 Skill](https://github.com/PCIEARIA/A6400-Extra-Menu/blob/main/skills/macos-install/SKILL.md)
-- 🩺 [15 KB 原廠色彩還原補丁](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/download/v5.5.1-hotfix/A6400-Factory-Color-Reset-Patch-NoWSL-WSL2.zip)
+- 🩺 [15 KB 原廠色彩還原補丁](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/download/v5.6.0-focusbracket/A6400-Factory-Color-Reset-Patch-NoWSL-WSL2.zip)
 - 🐛 [Issues 回報問題](https://github.com/PCIEARIA/A6400-Extra-Menu/issues)
 - ☕ [贊助支持開發](https://github.com/PCIEARIA/A6400-Extra-Menu/blob/main/SPONSOR.md)
 - 💬 QQ 交流群：`1067950967`（密碼 `PCIE0701`）
