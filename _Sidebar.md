@@ -23,6 +23,7 @@
 ### 🔗 快速傳送門
 - 📦 [下載全功能正式版 (V x.xx Latest)](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/latest)
 - 🪶 [下載純 LUT 精簡版 (V Lite V1)](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v.lite-1)
+- 📱 [Android 5GHz 快傳 App (v1.0.0)](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/android-sync-v1.0.0)
 - 🧪 [實驗嘗鮮分支 (V Test)](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v.test-2)
 - 📷 [A6100 V5.3.2 Universal](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v5.3.2-a6100-universal)
 - 🍎 [macOS AI 一鍵刷機 Skill](https://github.com/PCIEARIA/A6400-Extra-Menu/blob/main/skills/macos-install/SKILL.md)
