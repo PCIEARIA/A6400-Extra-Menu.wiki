@@ -14,7 +14,7 @@
 
 > **🛡️ [`v5.6.1-guardfix`](https://github.com/PCIEARIA/A6400-Extra-Menu/releases/tag/v5.6.1-guardfix)**（`package_id = 9db15f4631e3f21e`）在 `V5.6.0` 原生機身對焦包圍基礎上，完成底層載入器穩定性加固（2021 實機冷開機 `--diag` 滿分驗收）：
 > 1. **🛡️ `mlv2_guard` & `core.bin` 穩定性加固**：補強 `psm_dig_level_m` 智能跳過（實體機正常凍結不誤拒）、`PTRACE` 訊號保留 `stop_sig` 與逆序還原掛鉤 `hooks_revert()`。
-> 2. **🔭 原生機身對焦包圍（`FocusBracket_2019/2021.mod`，僅 `3.2 KB`）**：透過 OSAL 硬體佇列原生釋放快門＋`ObjCamera` 直接驅動自動對焦 E 接環鏡頭馬達完成真實焦點步進（全解析度 RAW / JPEG 直出），支援 `風光 5 張` / `微距 40 張` / `自訂參數`，拍完自動切回關閉。**建議先切至 `MF 手動對焦` 並對準最近處主體**！
+> 2. **🔭 原生機身對焦包圍（`FocusBracket_2019/2021.mod`，僅 `3.2 KB`）**：透過 OSAL 硬體佇列原生釋放快門＋`ObjCamera` 直接驅動自動對焦 E 接環鏡頭馬達完成真實焦點步進（全解析度 RAW / JPEG 直出），支援 `風光 5 張` / `微距 40 張` / `自訂參數`，拍完自動切回關閉。**建議先切至 `MF 手動對焦` 並對準最近處主體**（詳見 [**原生對焦包圍拍攝指南**](Focus-Bracketing-Guide)）！
 > 3. **✅ 完整繼承 `V5.5.1-Hotfix` 修復與改進**：包含 **WBI 休眠關機再開機 LUT 鎖死根治修復**、**螢幕右側左滑直喚原廠透明 LUT 滾輪（`LutSwipe`）** 與全部 13 個 Tab 7 模組。
 
 ---

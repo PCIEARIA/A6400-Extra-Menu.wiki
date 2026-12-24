@@ -8,6 +8,7 @@
 #### 🎨 影像與擴充功能
 - 🎞️ [**硬體膠片 LUT 與自訂包**](Live-Film-LUT-Guide)
 - 🌗 [**原生雙重曝光與鬼影疊層**](Double-Exposure-Guide)
+- 🔭 [**原生對焦包圍拍攝指南**](Focus-Bracketing-Guide)
 - 🔊 [**SD WAV 快門音與靜音解鎖**](Shutter-Sounds-and-Silent-Unlock)
 - 🎬 [**10-bit 4:2:2 錄影與 6K 超採**](Cine422-10bit-Video-Guide)
 - 🖥️ [**螢幕校色、UI 60fps 與 5GHz Wi-Fi**](DisplayCal-UI60fps-and-WiFi5GHz)
